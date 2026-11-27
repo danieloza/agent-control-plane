@@ -2,6 +2,9 @@
 
 > Mission-control product for running, reviewing, and governing AI agents with policy checks, approvals, incidents, replay diffs, and evaluation scorecards.
 
+> [!NOTE]
+> Continued in [AGIP](https://github.com/danieloza/agentic-governance-intelligence-platform) (May 2026), which carries this control plane further. See the [lineage](https://github.com/danieloza/agentic-governance-intelligence-platform#lineage).
+
 ![Demo walkthrough](docs/assets/demo-walkthrough.gif)
 
 ## Demo Walkthrough
